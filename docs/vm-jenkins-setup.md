@@ -13,9 +13,9 @@
 | 운영체제 | Ubuntu 22.04 LTS | Ubuntu 24.04 LTS | 스크립트를 22.04 호환으로 수정 |
 | 부팅 디스크 | 10GB → 30GB | 50GB | 확장, 6-2 참고 |
 | 고정 외부 IP | `<VM 외부 IP>` | - | 공개 저장소라 생략, 팀 공지 참고 |
-| 방화벽 | TCP 80/443, TCP 22(default-allow-ssh) | 8080, 22 |TTPS 적용 후 8080 규칙 비활성화 |
+| 방화벽 | TCP 80/443, TCP 22(default-allow-ssh) | 8080, 22 | 11/26 HTTPS 적용 후 8080 규칙 비활성화 |
 | 접속 방식 | OS Login | - | 6-1 참고 |
-| Jenkins 주소 | https://pillmate2026-jenkins.duckdns.org | - |HTTPS 적용 후 8080 규칙 비활성화 |
+| Jenkins 주소 | https://pillmate2026-jenkins.duckdns.org | - | 11/26부터 HTTPS |
 
 1번이 `apt update`, `apt upgrade`, `build-essential` 설치까지 마친 상태에서 작업을 넘겨받았다. 설치 직후에는 Jenkins 8080 포트가 모든 IP에 열려 있었다. 2026년 11월 26일 HTTPS가 적용되면서 Jenkins 주소가 `https://pillmate2026-jenkins.duckdns.org`로 바뀌었고, 8080 규칙은 비활성화하고 80/443 포트를 열었다.
 
