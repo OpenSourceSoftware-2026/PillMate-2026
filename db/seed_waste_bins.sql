@@ -1,3 +1,4 @@
+SET NAMES utf8mb4;
 USE pillmate_db;
 
 -- 공공데이터 전국폐의약품수거함표준데이터 기반 (6622개)

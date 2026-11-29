@@ -85,6 +85,10 @@ pipeline {
                             --dry-run=client -o yaml | kubectl apply -f -
                         set -x
 
+                        # DB: mysql-secret, mysql-init(ConfigMap)은 미리 kubectl로 생성해 둠 (git에 없음)
+                        kubectl apply -f k8s/mysql.yaml
+                        kubectl -n "$K8S_NS" rollout status deployment/mysql --timeout=300s
+
                         kubectl apply -f k8s/service.yaml
                         sed "s|IMAGE_TAG|${IMAGE_TAG}|g" k8s/deployment.yaml | kubectl apply -f -
                         kubectl -n "$K8S_NS" annotate deployment/pillmate \
