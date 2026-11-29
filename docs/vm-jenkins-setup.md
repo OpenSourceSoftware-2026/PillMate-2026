@@ -1,4 +1,4 @@
-PillMate CI/CD 보고서 – VM 환경 구성 및 Jenkins 설치
+****PillMate CI/CD 보고서 – VM 환경 구성 및 Jenkins 설치
 
 1. VM 환경
 
@@ -163,3 +163,4 @@ df -h /                     # 결과 확인
 [x] 1번과 협의해 디스크 30GB 확장, 파티션·파일시스템 확장까지 완료
 [x] 팀에 Jenkins 주소·계정 공유
 [x] Jenkinsfile 작성 담당 확인: 3번 담당으로 작성 완료 (#2)
+****
